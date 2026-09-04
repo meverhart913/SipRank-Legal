@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete Your SipRank Account</title>
+  <meta name="description" content="Request deletion of a SipRank account and associated private data.">
+  <style>
+    :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0b0e13;color:#eef2f7;line-height:1.62}main{width:min(760px,calc(100% - 32px));margin:0 auto;padding:48px 0 72px}a{color:#7dd3fc}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.08}h2{margin-top:32px}p,li{color:#cbd5e1}.brand{color:#b7f34a;font-weight:900;letter-spacing:.08em}.card{background:#121722;border:1px solid #273244;border-radius:14px;padding:20px;margin-top:28px}label{display:block;font-weight:650;margin:14px 0 6px}input,textarea{width:100%;border:1px solid #39465c;border-radius:9px;background:#0d121a;color:#f8fafc;padding:11px 12px;font:inherit}textarea{min-height:110px;resize:vertical}button{margin-top:14px;border:0;border-radius:9px;padding:11px 16px;font:inherit;font-weight:750;cursor:pointer;background:#b7f34a;color:#0b0e13}.notice{display:none;padding:12px 14px;border-radius:9px;margin:12px 0 18px}.success{background:#12301f;border:1px solid #24633c}.error{background:#351719;border:1px solid #7f2d31}.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.warning{border-left:3px solid #f0c674;padding-left:14px}
+  </style>
+</head>
+<body>
+<main>
+  <a href="../" class="brand" style="text-decoration:none">SIPRANK</a>
+  <h1>Delete your SipRank account</h1>
+  <p>You can permanently delete your SipRank account and associated private data from inside the app or request deletion here if you no longer have access to the app.</p>
+
+  <h2>Delete in the app</h2>
+  <p>Open <strong>Profile</strong> in SipRank and choose <strong>Delete account and data</strong>. SipRank requires two confirmations before deletion.</p>
+
+  <h2>What deletion removes</h2>
+  <ul><li>your SipRank account identity and profile;</li><li>private ratings, reviews, tasting notes, tried status, and wishlist data;</li><li>private journal photos;</li><li>private product-submission photos; and</li><li>account-linked photo-lookup usage records.</li></ul>
+  <p class="warning">Non-personal drink-submission facts may be retained for catalog moderation. If retained, they are disconnected from the deleted account and private photo references are cleared.</p>
+
+  <h2>Request deletion without the app</h2>
+  <p>Enter the email address used for your SipRank account. We may email that address to verify that you control the account before completing deletion. You will not be required to reinstall SipRank.</p>
+  <div class="card">
+    <div id="success" class="notice success">Your deletion request was sent. Check your email if we need to verify account ownership.</div>
+    <div id="error" class="notice error">Your deletion request could not be sent. Please try again later.</div>
+    <form method="post" action="https://zvrrtbmzhlgelwsljwsz.supabase.co/functions/v1/account-deletion">
+      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label for="email">SipRank account email</label><input id="email" name="email" type="email" required maxlength="254" autocomplete="email">
+      <label for="message">Optional note</label><textarea id="message" name="message" maxlength="1500" placeholder="Anything we should know about your request"></textarea>
+      <button type="submit">Request account deletion</button>
+    </form>
+  </div>
+  <p style="margin-top:32px"><a href="../privacy/">Read the SipRank Privacy Policy</a></p>
+</main>
+<script>
+  const p=new URLSearchParams(location.search);if(p.get('sent')==='1')document.getElementById('success').style.display='block';if(p.get('error')==='1')document.getElementById('error').style.display='block';
+</script>
+</body>
+</html>
