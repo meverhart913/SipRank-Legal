@@ -13,7 +13,7 @@
 <main>
   <a href="../" class="brand" style="text-decoration:none">SIPRANK</a>
   <h1>Privacy Policy</h1>
-  <div class="meta"><strong>Effective:</strong> September 4, 2026 · <strong>Last updated:</strong> September 4, 2026</div>
+  <div class="meta"><strong>Effective:</strong> September 4, 2026 · <strong>Last updated:</strong> December 8, 2026</div>
   <p>This Privacy Policy explains how <strong>SipRank</strong> ("SipRank," "we," "us," or "our") handles information when you use the SipRank mobile application, including beta versions. SipRank is an independent energy-drink discovery, rating, journaling, barcode-scanning, and product-submission app.</p>
 
   <h2>1. Information we collect</h2>
@@ -34,10 +34,11 @@
   <p>SipRank records limited account-linked lookup timestamps/counts to enforce rate and cost limits on the optional photo-identification feature.</p>
 
   <h3>Information stored on your device</h3>
-  <p>SipRank may store your authenticated session and account-specific pending review data locally on your device so the app can keep you signed in and retry failed synchronization.</p>
+  <p>SipRank may store your authenticated session and account-specific pending review data locally on your device so the app can keep you signed in and retry failed synchronization. Local app data may remain on your device until you sign out, delete your account, clear the app's data, or uninstall the app, depending on the type of data and operating-system behavior.</p>
 
-  <h3>Privacy inquiries</h3>
-  <p>If you use the contact form on this page, we process the email address and message you provide so we can respond. Inquiries are forwarded to the developer through Resend and are not added to your SipRank journal or profile.</p>
+  <h3>Privacy inquiries and account deletion requests</h3>
+  <p>If you use the contact form on this page, we process the email address and message you provide so we can respond. Privacy inquiries record only rate-limit metadata (including a hashed network identifier) to prevent abuse, are forwarded to the developer through Resend, and are not added to your SipRank journal or profile.</p>
+  <p>If you submit an account deletion request without the app using our <a href="../delete-account/">account deletion page</a>, the request is recorded with your email address, optional note, and a hashed network identifier for abuse and rate limiting so the request can be verified and processed.</p>
 
   <h2>2. Device permissions</h2>
   <ul><li><strong>Camera:</strong> to scan drink barcodes and, when you choose, photograph cans or nutrition labels.</li><li><strong>Photos/media:</strong> to let you select a can or label photo when supported by your device.</li></ul>
@@ -50,18 +51,18 @@
   <h2>4. Service providers and sharing</h2>
   <h3>Supabase</h3><p>Supabase provides account authentication, database services, private file storage, and server-side functions.</p>
   <h3>OpenAI</h3><p>OpenAI processes product photos, barcode information, and product-identification prompts only when you voluntarily use photo-assisted identification. The feature may use web search to verify product information.</p>
-  <h3>Resend</h3><p>Resend is used to deliver administrative email notifications about new product submissions and to forward privacy inquiries. Submission-notification emails are designed not to include your account email address or private photo files, but they may contain submitted product facts and notes included with a product submission.</p>
+  <h3>Resend</h3><p>Resend is used to deliver administrative email notifications about new product submissions, forward privacy inquiries, and deliver web account-deletion request notifications. Submission-notification emails are designed not to include your account email address or private photo files, but they may contain submitted product facts and notes included with a product submission.</p>
   <p>We may also disclose information when required by law, legal process, or to protect the security, rights, and safety of SipRank, its users, or others.</p>
 
   <h2>5. Security</h2>
   <p>SipRank uses encrypted HTTPS connections, Supabase Row Level Security for owner-scoped account data, private storage buckets for journal and submission photos, server-side handling of privileged API keys and secrets, and authenticated account-deletion and photo-identification functions. No internet service can guarantee absolute security.</p>
 
   <h2>6. Data retention</h2>
-  <p>Account, profile, journal, and related private data are generally retained while your account is active. Private journal photos and submission photos are removed as part of account deletion. Account-linked photo-lookup usage records are also removed when the account is deleted. Product facts submitted for catalog moderation may be retained after account deletion in de-identified form because they describe a drink rather than the deleted account. Privacy inquiry messages may be retained as reasonably necessary to respond, maintain records, or meet legal/security obligations.</p>
+  <p>Account, profile, journal, and related private data are generally retained while your account is active. Private journal photos and submission photos are removed as part of account deletion. Account-linked photo-lookup usage records are also removed when the account is deleted. Non-personal drink-submission facts submitted for catalog moderation may be retained after account deletion in de-identified form because they describe a drink rather than the deleted account; when retained, the account identifier is removed, stored private photo references are cleared, and free-text submission notes are cleared. Privacy inquiry messages and web account-deletion request records may be retained as reasonably necessary to respond, process requests, maintain records, or meet legal/security obligations.</p>
 
   <h2>7. Account and data deletion</h2>
   <p>SipRank provides an in-app account deletion option. When deletion completes, SipRank removes the account identity and associated private account data, including the profile, private journal/review records, journal photos, submission photos, and account-linked photo-lookup usage records.</p>
-  <p>Non-personal drink-submission facts may be retained for catalog moderation. When retained after account deletion, the account identifier is removed and stored private photo references are cleared.</p>
+  <p>Non-personal drink-submission facts may be retained for catalog moderation. When retained after account deletion, the account identifier is removed, stored private photo references are cleared, and free-text submission notes are cleared.</p>
   <p><a href="../delete-account/">Request account deletion without the app.</a></p>
 
   <h2>8. Children's privacy</h2>
@@ -74,7 +75,7 @@
   <p>We may update this Privacy Policy as SipRank changes. This page will show the effective and latest update dates. Material changes to personal-information handling will be reflected here and, when appropriate, in the app.</p>
 
   <h2>11. Contact</h2>
-  <p>Use this form for privacy questions, data requests, or account-deletion assistance. Do not include passwords or other highly sensitive information.</p>
+  <p>Use this form for privacy questions, data requests, or account-deletion assistance. To submit an account-deletion request without the app, use our <a href="../delete-account/">account deletion page</a>. Do not include passwords or other highly sensitive information.</p>
   <div class="card">
     <div id="success" class="notice success">Your privacy inquiry was sent. Thank you.</div>
     <div id="error" class="notice error">Your privacy inquiry could not be sent. Please try again later.</div>
