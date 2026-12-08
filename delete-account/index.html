@@ -20,13 +20,13 @@
 
   <h2>What deletion removes</h2>
   <ul><li>your SipRank account identity and profile;</li><li>private ratings, reviews, tasting notes, tried status, and wishlist data;</li><li>private journal photos;</li><li>private product-submission photos; and</li><li>account-linked photo-lookup usage records.</li></ul>
-  <p class="warning">Non-personal drink-submission facts may be retained for catalog moderation. If retained, they are disconnected from the deleted account and private photo references are cleared.</p>
+  <p class="warning">Non-personal drink-submission facts may be retained for catalog moderation. If retained, they are disconnected from the deleted account, private photo references are cleared, and free-text submission notes are cleared.</p>
 
   <h2>Request deletion without the app</h2>
-  <p>Enter the email address used for your SipRank account. Your request will be recorded immediately. If we need to verify account ownership before completing deletion, we will contact that account email address. You will not be required to reinstall SipRank.</p>
+  <p>Enter the email address used for your SipRank account. Successfully submitted requests are recorded for processing and ownership verification. If we need to verify account ownership before completing deletion, we will contact that account email address. You will not be required to reinstall SipRank. Rate limiting is applied to prevent abuse.</p>
   <div class="card">
     <div id="success" class="notice success">Your deletion request was received. If account ownership verification is needed, we will contact the SipRank account email address.</div>
-    <div id="error" class="notice error">Your deletion request could not be sent. Please try again later.</div>
+    <div id="error" class="notice error">Your deletion request could not be completed right now (for example, due to temporary delivery issues or rate limiting). If you still have SipRank installed, delete immediately under Profile &rarr; Delete account and data. Otherwise, wait an hour and try again, or contact us through the <a href="../privacy/">Privacy Policy page</a>.</div>
     <form method="post" action="https://zvrrtbmzhlgelwsljwsz.supabase.co/functions/v1/account-deletion">
       <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
       <label for="email">SipRank account email</label><input id="email" name="email" type="email" required maxlength="254" autocomplete="email">
